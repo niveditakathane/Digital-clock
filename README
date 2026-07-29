@@ -1,0 +1,19 @@
+# Digital Clock in C
+
+## Description
+A simple digital clock developed in C that displays hours, minutes, and seconds.
+
+## Features
+- Real-time clock
+- 24-hour format
+- Built using C language
+- Console-based application
+
+## Technologies Used
+- C
+- GCC Compiler
+- Visual Studio Code
+
+## How to Run
+gcc main.c -o digitalclock.exe
+.\digitalclock.exe
